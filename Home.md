@@ -7,6 +7,7 @@ A roboticized sockpuppet for playing with discourse on [TheDailyWTF.com](http://
 * [async](https://github.com/caolan/async) : Used for asynchronous IO bound processing within @SockBot
 * [request](https://github.com/mikeal/request) : Simplified Http Client used as a web "browser" to interact with Discourse
 * [xregexp](http://xregexp.com/): Extended Regular Expressions for JavaScript used to improve parsing of posts.
+* [js-yaml](https://github.com/nodeca/js-yaml): YAML parser for javascript
 
 **NOTA BENE**
 
