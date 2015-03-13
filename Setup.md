@@ -31,7 +31,7 @@ some modules have optional dependencies. If you do not want to install the optio
 <a name="configure">
 ##Configure
 
-SockBot configuration is controlled by a YAML file that is read by SockBot on startup. For information on all the available options and what they mean see [Configuration File](ConfigurationFile.md). A minimal configuration file enabling the Summoner module is produced below:
+SockBot configuration is controlled by a YAML file that is read by SockBot on startup. For information on all the available options and what they mean see [Configuration File](ConfigurationFile). A minimal configuration file enabling the Summoner module is produced below:
 
 ```
 ---
