@@ -1,5 +1,6 @@
-# Summoner Module
+# Summoner
 ## Version 1.1.0
+### `sock_modules/sumon.js`
 
 Allow Summoning of bot to play in certain threads
 
