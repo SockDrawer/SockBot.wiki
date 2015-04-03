@@ -68,4 +68,6 @@ exec su user -c "node SockBot.js Config.yml"
 
 ```
 
+Note: In the default Ubuntu Node.js installation, the default command to run Node.js is `nodejs`, not `node`. If you're on Ubuntu, replace as needed
+
 //TODO: make an example systemd script too.
